@@ -20,9 +20,9 @@ I architect and deliver complete software solutions—from interactive **Blazor*
 
 | Repository | Architectural Focus | Key Technologies |
 | :--- | :--- | :--- |
-| **[Enterprise Order API](https://github.com)** | End-to-end order management solution featuring a Clean Architecture ASP.NET Core 8 API, server-side pricing rules, JWT auth, and Docker support. | `ASP.NET Core 8` · `EF Core` · `SQL Server` · `xUnit` |
+| **[Enterprise Order API & Blazor Portal](https://github.com)** | Full-stack order management solution featuring a Clean Architecture ASP.NET Core 8 API, interactive Blazor Server UI, JWT auth, and Docker support. | `ASP.NET Core 8` · `Blazor` · `EF Core` · `SQL Server` |
+| **[.NET & SQL Bulk ETL Engine](https://github.com)** | Constant-memory CSV streaming pipeline (`IAsyncEnumerable`) with `SqlBulkCopy` staging, atomic T-SQL `MERGE`, and a React + TypeScript batch monitor. | `.NET 8` · `T-SQL` · `React` · `TypeScript` |
 | **[.NET Resilience & Patterns](https://github.com)** | Thread-safe implementations of idempotent payment processing, sliding-window rate limiting, and circuit-breaker decorators. | `C# 12` · `Concurrency` · `Design Patterns` · `xUnit` |
-| **[.NET & SQL Bulk ETL Engine](https://github.com)** | Constant-memory CSV streaming pipeline (`IAsyncEnumerable`) with `SqlBulkCopy` staging, atomic T-SQL `MERGE`, and dead-letter isolation. | `.NET 8` · `T-SQL` · `SqlBulkCopy` · `SHA-256` |
 
 ---
 
