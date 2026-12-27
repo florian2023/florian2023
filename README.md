@@ -1,14 +1,15 @@
 ### Hi, I'm Florian Gomes 👋
 
-**Senior .NET & SQL Server Consultant** specializing in resilient backend architectures, high-throughput data engineering, and enterprise AI integrations.
+**Senior Full-Stack Engineer (.NET & Modern Web)** specializing in end-to-end web applications, resilient RESTful APIs, high-throughput SQL Server data pipelines, and enterprise AI integrations.
 
-I design and build fault-tolerant backend systems, scalable RESTful APIs, and data pipelines using **C# (.NET 8)**, **ASP.NET Core**, **SQL Server**, **Azure**, and **Semantic Kernel**.
+I architect and deliver complete software solutions—from responsive, type-safe frontend interfaces down to fault-tolerant **C# (.NET 8)** backends, optimized **SQL Server** databases, and **Azure OpenAI / Semantic Kernel** workflows.
 
 ---
 
 ### Core Technical Stack
 
-- **Backend & Architecture:** C# 12, .NET 8, ASP.NET Core Web API, Clean Architecture, Repository & Unit of Work, SOLID & Enterprise Design Patterns
+- **Frontend & Web UI:** TypeScript, JavaScript (ES6+), React / Angular, HTML5, CSS3, REST & OpenAPI Integration
+- **Backend & Architecture:** C# 12, .NET 8, ASP.NET Core Web API, Clean Architecture, Repository & Unit of Work, Enterprise Design Patterns
 - **Data & Persistence:** SQL Server (T-SQL, Query Optimization, `SqlBulkCopy`, `MERGE`), Entity Framework Core, Dapper
 - **Resilience & Concurrency:** Idempotent APIs, Circuit Breakers, Sliding-Window Rate Limiting, Multi-Threading (`SemaphoreSlim`, `Lazy<T>`, `ConcurrentDictionary`)
 - **Cloud, DevOps & AI:** Microsoft Azure, Docker, Docker Compose, Azure OpenAI, Microsoft Semantic Kernel, xUnit, Moq
@@ -19,7 +20,7 @@ I design and build fault-tolerant backend systems, scalable RESTful APIs, and da
 
 | Repository | Architectural Focus | Key Technologies |
 | :--- | :--- | :--- |
-| **[Enterprise Order API](https://github.com)** | Production-oriented RESTful Web API with Clean Architecture, server-side pricing rules, JWT auth, and Docker support. | `ASP.NET Core 8` · `EF Core` · `SQL Server` · `xUnit` |
+| **[Enterprise Order API](https://github.com)** | End-to-end order management solution featuring a Clean Architecture ASP.NET Core 8 API, server-side pricing rules, JWT auth, and Docker support. | `ASP.NET Core 8` · `EF Core` · `SQL Server` · `xUnit` |
 | **[.NET Resilience & Patterns](https://github.com)** | Thread-safe implementations of idempotent payment processing, sliding-window rate limiting, and circuit-breaker decorators. | `C# 12` · `Concurrency` · `Design Patterns` · `xUnit` |
 | **[.NET & SQL Bulk ETL Engine](https://github.com)** | Constant-memory CSV streaming pipeline (`IAsyncEnumerable`) with `SqlBulkCopy` staging, atomic T-SQL `MERGE`, and dead-letter isolation. | `.NET 8` · `T-SQL` · `SqlBulkCopy` · `SHA-256` |
 | **[Semantic Kernel Copilot](https://github.com)** | Enterprise Generative AI blueprints and a multi-plugin .NET copilot integrating Azure OpenAI, Bing Search, Azure Maps, and custom IoT plugins. | `Semantic Kernel` · `Azure OpenAI` · `C#` · `Python` |
@@ -27,6 +28,6 @@ I design and build fault-tolerant backend systems, scalable RESTful APIs, and da
 ---
 
 ### Engineering Principles
-- **Predictability Under Load:** Designing idempotent endpoints and atomic database operations to eliminate race conditions and duplicate side effects.
-- **Set-Based Data Performance:** Leveraging SQL Server staging tables, composite indexing, and streaming I/O rather than memory-heavy row-by-row processing.
+- **End-to-End Ownership:** Designing cohesive contracts between type-safe frontend clients, versioned REST APIs, and relational schemas.
+- **Predictability Under Load:** Building idempotent endpoints and atomic database operations to eliminate race conditions and duplicate side effects.
 - **Verifiable Quality:** Backing business rules, concurrency primitives, and edge cases with automated **xUnit** test suites.
