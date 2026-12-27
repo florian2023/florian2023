@@ -1,14 +1,14 @@
 ### Hi, I'm Florian Gomes 👋
 
-**Senior Full-Stack Engineer (.NET & Modern Web)** specializing in end-to-end web applications, resilient RESTful APIs, high-throughput SQL Server data pipelines, and enterprise AI integrations.
+**Senior Full-Stack Engineer (.NET, Blazor & React)** specializing in end-to-end web applications, resilient RESTful APIs, high-throughput SQL Server data pipelines, and enterprise AI integrations.
 
-I architect and deliver complete software solutions—from responsive, type-safe frontend interfaces down to fault-tolerant **C# (.NET 8)** backends, optimized **SQL Server** databases, and **Azure OpenAI / Semantic Kernel** workflows.
+I architect and deliver complete software solutions—from interactive **Blazor** and **React / TypeScript** web interfaces down to fault-tolerant **C# (.NET 8)** backends, optimized **SQL Server** databases, and **Azure OpenAI / Semantic Kernel** workflows.
 
 ---
 
 ### Core Technical Stack
 
-- **Frontend & Web UI:** TypeScript, JavaScript (ES6+), React / Angular, HTML5, CSS3, REST & OpenAPI Integration
+- **Frontend & Web UI:** Blazor (Server & WebAssembly), React, TypeScript, JavaScript (ES6+), HTML5, CSS3, REST & OpenAPI Integration
 - **Backend & Architecture:** C# 12, .NET 8, ASP.NET Core Web API, Clean Architecture, Repository & Unit of Work, Enterprise Design Patterns
 - **Data & Persistence:** SQL Server (T-SQL, Query Optimization, `SqlBulkCopy`, `MERGE`), Entity Framework Core, Dapper
 - **Resilience & Concurrency:** Idempotent APIs, Circuit Breakers, Sliding-Window Rate Limiting, Multi-Threading (`SemaphoreSlim`, `Lazy<T>`, `ConcurrentDictionary`)
@@ -31,3 +31,4 @@ I architect and deliver complete software solutions—from responsive, type-safe
 - **End-to-End Ownership:** Designing cohesive contracts between type-safe frontend clients, versioned REST APIs, and relational schemas.
 - **Predictability Under Load:** Building idempotent endpoints and atomic database operations to eliminate race conditions and duplicate side effects.
 - **Verifiable Quality:** Backing business rules, concurrency primitives, and edge cases with automated **xUnit** test suites.
+
