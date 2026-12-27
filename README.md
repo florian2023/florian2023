@@ -23,7 +23,6 @@ I architect and deliver complete software solutions—from interactive **Blazor*
 | **[Enterprise Order API](https://github.com)** | End-to-end order management solution featuring a Clean Architecture ASP.NET Core 8 API, server-side pricing rules, JWT auth, and Docker support. | `ASP.NET Core 8` · `EF Core` · `SQL Server` · `xUnit` |
 | **[.NET Resilience & Patterns](https://github.com)** | Thread-safe implementations of idempotent payment processing, sliding-window rate limiting, and circuit-breaker decorators. | `C# 12` · `Concurrency` · `Design Patterns` · `xUnit` |
 | **[.NET & SQL Bulk ETL Engine](https://github.com)** | Constant-memory CSV streaming pipeline (`IAsyncEnumerable`) with `SqlBulkCopy` staging, atomic T-SQL `MERGE`, and dead-letter isolation. | `.NET 8` · `T-SQL` · `SqlBulkCopy` · `SHA-256` |
-| **[Semantic Kernel Copilot](https://github.com)** | Enterprise Generative AI blueprints and a multi-plugin .NET copilot integrating Azure OpenAI, Bing Search, Azure Maps, and custom IoT plugins. | `Semantic Kernel` · `Azure OpenAI` · `C#` · `Python` |
 
 ---
 
@@ -31,4 +30,3 @@ I architect and deliver complete software solutions—from interactive **Blazor*
 - **End-to-End Ownership:** Designing cohesive contracts between type-safe frontend clients, versioned REST APIs, and relational schemas.
 - **Predictability Under Load:** Building idempotent endpoints and atomic database operations to eliminate race conditions and duplicate side effects.
 - **Verifiable Quality:** Backing business rules, concurrency primitives, and edge cases with automated **xUnit** test suites.
-
