@@ -2,13 +2,13 @@
 
 **Senior .NET & SQL Server Consultant** specializing in resilient backend architectures, high-throughput data engineering, and enterprise AI integrations.
 
-I design and build fault-tolerant distributed systems, scalable RESTful APIs, and data pipelines using **C# (.NET 8)**, **ASP.NET Core**, **SQL Server**, **Azure**, and **Semantic Kernel**.
+I design and build fault-tolerant backend systems, scalable RESTful APIs, and data pipelines using **C# (.NET 8)**, **ASP.NET Core**, **SQL Server**, **Azure**, and **Semantic Kernel**.
 
 ---
 
 ### Core Technical Stack
 
-- **Backend & Architecture:** C# 12, .NET 8, ASP.NET Core Web API, Clean Architecture, CQRS, Microservices
+- **Backend & Architecture:** C# 12, .NET 8, ASP.NET Core Web API, Clean Architecture, Repository & Unit of Work, SOLID & Enterprise Design Patterns
 - **Data & Persistence:** SQL Server (T-SQL, Query Optimization, `SqlBulkCopy`, `MERGE`), Entity Framework Core, Dapper
 - **Resilience & Concurrency:** Idempotent APIs, Circuit Breakers, Sliding-Window Rate Limiting, Multi-Threading (`SemaphoreSlim`, `Lazy<T>`, `ConcurrentDictionary`)
 - **Cloud, DevOps & AI:** Microsoft Azure, Docker, Docker Compose, Azure OpenAI, Microsoft Semantic Kernel, xUnit, Moq
